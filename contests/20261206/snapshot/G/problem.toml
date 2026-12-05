@@ -1,0 +1,56 @@
+title = "促销活动"
+rating = 900
+tags = ["greedy", "sortings", "前缀和"]
+group = "前缀和与差分"
+
+[limits]
+time = "2s"
+memory = "256MB"
+
+[[source]]
+platform = "codeforces"
+id = "1697B"
+url = "https://codeforces.com/problemset/problem/1697/B"
+
+[package]
+checker = "wcmp"
+
+[[test]]
+gen = "gen_random"
+args = "--mode random {i}"
+repeat = 4
+tag = "small"
+
+[[test]]
+gen = "gen_random"
+args = "--mode edge --shape 0 101"
+tag = "edge"
+
+[[test]]
+gen = "gen_random"
+args = "--mode edge --shape 1 102"
+tag = "edge"
+
+[[test]]
+gen = "gen_random"
+args = "--mode edge --shape 2 103"
+tag = "edge"
+
+[[test]]
+gen = "gen_random"
+args = "--mode max 201"
+tag = "max"
+
+[[test]]
+gen = "gen_random"
+args = "--mode anti 301"
+tag = "hack"
+
+[solutions.std]
+main = true
+
+[solutions.alt]
+expect = "AC"
+
+[solutions.wa]
+expect = "WA"

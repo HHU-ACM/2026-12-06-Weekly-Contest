@@ -1,0 +1,49 @@
+title = "平衡的队列"
+tags = ["RMQ", "ST表", "线段树"]
+
+[limits]
+time = "1s"
+memory = "256MB"
+
+[package]
+checker = "wcmp"
+
+[[test]]
+gen = "gen_random"
+args = "--mode random {i}"
+repeat = 4
+tag = "small"
+
+[[test]]
+gen = "gen_random"
+args = "--mode edge --shape 0 101"
+tag = "edge"
+
+[[test]]
+gen = "gen_random"
+args = "--mode edge --shape 1 102"
+tag = "edge"
+
+[[test]]
+gen = "gen_random"
+args = "--mode edge --shape 2 103"
+tag = "edge"
+
+[[test]]
+gen = "gen_random"
+args = "--mode max 201"
+tag = "max"
+
+[[test]]
+gen = "gen_random"
+args = "--mode anti 301"
+tag = "hack"
+
+[solutions.std]
+main = true
+
+[solutions.alt]
+expect = "AC"
+
+[solutions.tle]
+expect = "TLE"

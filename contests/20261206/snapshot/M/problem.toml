@@ -1,0 +1,54 @@
+title = "温侃的疑问"
+tags = ["字符串", "贪心"]
+group = "字符串"
+
+[limits]
+time = "1s"
+memory = "256MB"
+
+[package]
+
+[[test]]
+gen = "gen_random"
+args = "--mode small {i}"
+repeat = 3
+tag = "small"
+
+[[test]]
+gen = "gen_random"
+args = "--mode edge {i}"
+tag = "edge"
+
+[[test]]
+gen = "gen_random"
+args = "--mode hack {i}"
+tag = "hack"
+
+[[test]]
+gen = "gen_random"
+args = "--mode random {i}"
+tag = "random"
+
+[[test]]
+gen = "gen_random"
+args = "--mode max {i}"
+tag = "max"
+
+[[test]]
+gen = "gen_random"
+args = "--mode max --variant 1 {i}"
+tag = "max"
+
+[[test]]
+gen = "gen_random"
+args = "--mode max --variant 2 {i}"
+tag = "max"
+
+[solutions.std]
+main = true
+
+[solutions.alt]
+expect = "AC"
+
+[solutions.wa]
+expect = "WA"

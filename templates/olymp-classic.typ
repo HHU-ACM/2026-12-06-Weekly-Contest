@@ -321,10 +321,14 @@
   }
   align(center, {
     text(font: with-cjk(optical("Latin Modern Roman", lm-roman-10, sizes.LARGE), cjk-hei), size: sizes.LARGE, ..strut(sizes.LARGE))[#name \ 试题册]
-    v(1.5em)
-    text(..strut(sizes.large), kai(size: sizes.large, if author == none { "出题人" } else { author }))
-    v(1em)
-    text(..strut(sizes.large), serif(size: sizes.large, date))
+    if author != none and (type(author) != str or author.trim() != "") {
+      v(1.5em)
+      text(..strut(sizes.large), kai(size: sizes.large, author))
+    }
+    if date != none and (type(date) != str or date.trim() != "") {
+      v(1em)
+      text(..strut(sizes.large), serif(size: sizes.large, date))
+    }
   })
   place(bottom + center, float: true, context {
     let problems = query(<xcpc-problem>)
@@ -372,10 +376,14 @@
   }
   align(center, {
     text(font: with-cjk(optical("Latin Modern Roman", lm-roman-10, sizes.LARGE), cjk-hei), size: sizes.LARGE, ..strut(sizes.LARGE))[#name \ #word("editorial")]
-    v(1.5em)
-    text(..strut(sizes.large), kai(size: sizes.large, if author == none { "出题人" } else { author }))
-    v(1em)
-    text(..strut(sizes.large), serif(size: sizes.large, date))
+    if author != none and (type(author) != str or author.trim() != "") {
+      v(1.5em)
+      text(..strut(sizes.large), kai(size: sizes.large, author))
+    }
+    if date != none and (type(date) != str or date.trim() != "") {
+      v(1em)
+      text(..strut(sizes.large), serif(size: sizes.large, date))
+    }
   })
   place(bottom + center, float: true, context {
     let rows = query(<xcpc-tutorial>).map(t => {

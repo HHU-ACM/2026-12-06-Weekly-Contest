@@ -1,0 +1,3 @@
+template = "olymp-classic"
+has-custom-template = true
+has-preamble = false

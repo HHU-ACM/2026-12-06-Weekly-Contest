@@ -1,0 +1,60 @@
+title = "约数卡牌游戏"
+tags = ["math", "number theory"]
+group = "数论"
+
+[limits]
+time = "1s"
+memory = "256MB"
+
+[[source]]
+platform = "codeforces"
+id = "2289A"
+url = "https://codeforces.com/contest/2289/problem/A"
+
+[package]
+checker = "nyesno"
+
+[[test]]
+gen = "gen_random"
+args = "--mode small {i}"
+repeat = 3
+tag = "small"
+
+[[test]]
+gen = "gen_random"
+args = "--mode edge {i}"
+tag = "edge"
+
+[[test]]
+gen = "gen_random"
+args = "--mode hack {i}"
+tag = "hack"
+
+[[test]]
+gen = "gen_random"
+args = "--mode random {i}"
+tag = "random"
+
+[[test]]
+gen = "gen_random"
+args = "--mode max {i}"
+tag = "max"
+
+[[test]]
+gen = "gen_random"
+args = "--mode max --variant 1 {i}"
+tag = "max"
+
+[[test]]
+gen = "gen_random"
+args = "--mode max --variant 2 {i}"
+tag = "max"
+
+[solutions.std]
+main = true
+
+[solutions.alt]
+expect = "AC"
+
+[solutions.wa]
+expect = "WA"

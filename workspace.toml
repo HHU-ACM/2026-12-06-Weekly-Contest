@@ -1,1 +1,2 @@
 template = "olymp-classic"
+groups = ["二分", "字符串", "动态规划", "前缀和与差分", "数论"]

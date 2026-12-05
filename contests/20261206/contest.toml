@@ -1,6 +1,64 @@
-name = "20261206周赛"
+name = "HHUACM-2026-12-06-周赛"
 language = "chinese"
+date = "2026-12-06"
+frozen = true
+
+[[problem]]
+id = "quantum-primality"
+label = "A"
+
+[[problem]]
+id = "closest-to-the-left"
+label = "B"
+
+[[problem]]
+id = "fast-search"
+label = "C"
+
+[[problem]]
+id = "very-easy-task"
+label = "D"
 
 [[problem]]
 id = "cf-2290d"
-label = "A"
+label = "E"
+
+[[problem]]
+id = "atcoder-abc486-d"
+label = "F"
+
+[[problem]]
+id = "cf-1697b"
+label = "G"
+
+[[problem]]
+id = "cf-1807d"
+label = "H"
+
+[[problem]]
+id = "cf-2278a"
+label = "I"
+
+[[problem]]
+id = "cf-2289a"
+label = "J"
+
+[[problem]]
+id = "cf-313b"
+label = "K"
+
+[[problem]]
+id = "repos"
+label = "L"
+
+[[problem]]
+id = "wenkan-question"
+label = "M"
+
+[[problem]]
+id = "aggressive-cows"
+label = "N"
+
+[[problem]]
+id = "balanced-lineup"
+label = "O"

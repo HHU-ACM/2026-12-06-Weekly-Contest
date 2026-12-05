@@ -1,0 +1,39 @@
+title = "量子素数判定"
+
+[package]
+checker = "checker.cpp"
+
+[limits]
+time = "1 秒"
+memory = "256 MB"
+
+[[test]]
+gen = "gen_random"
+args = "-T 500000 {i}"
+repeat = 5
+tag = "random"
+
+[solutions.std]
+main = true
+expect = ["AC"]
+
+[solutions.mr_int128]
+expect = ["AC"]
+
+[solutions.mr_unpruned]
+expect = ["AC"]
+
+[solutions.all_no]
+expect = ["AC"]
+
+[solutions.all_no_read]
+expect = ["AC"]
+
+[solutions.mr_slow]
+expect = ["TLE"]
+
+[solutions.all_yes]
+expect = ["WA"]
+
+[solutions.bad_format]
+expect = ["WA"]

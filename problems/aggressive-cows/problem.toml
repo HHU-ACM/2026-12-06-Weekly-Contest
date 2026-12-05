@@ -1,0 +1,54 @@
+title = "愤怒的牛"
+tags = ["二分", "贪心"]
+group = "二分"
+
+[limits]
+time = "1s"
+memory = "256MB"
+
+[package]
+
+[[test]]
+gen = "gen_random"
+args = "--mode random --seed {i}"
+repeat = 3
+tag = "small"
+
+[[test]]
+gen = "gen_random"
+args = "--mode edge --variant 0 1"
+tag = "edge"
+
+[[test]]
+gen = "gen_random"
+args = "--mode edge --variant 1 2"
+tag = "edge"
+
+[[test]]
+gen = "gen_random"
+args = "--mode edge --variant 2 3"
+tag = "edge"
+
+[[test]]
+gen = "gen_random"
+args = "--mode anti --seed 1"
+tag = "hack"
+
+[[test]]
+gen = "gen_random"
+args = "--mode max --variant 0 --seed 1"
+tag = "max"
+
+[[test]]
+gen = "gen_random"
+args = "--mode max --variant 1 --seed 2"
+tag = "max"
+
+[solutions.std]
+main = true
+
+[solutions.alt]
+expect = "AC"
+
+[solutions.wa]
+expect = "WA"
