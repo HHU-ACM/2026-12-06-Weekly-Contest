@@ -1,0 +1,20 @@
+title = "Letters Down"
+tags = ["data structures", "dsu", "greedy", "implementation", "strings"]
+
+[limits]
+time = "1s"
+memory = "256MB"
+
+[[source]]
+platform = "codeforces"
+id = "2290D"
+url = "https://codeforces.com/contest/2290/problem/D"
+
+[[test]]
+gen = "gen_random"
+args = "-n 10 {i}"
+repeat = 3
+tag = "small"
+
+[solutions.std]
+main = true

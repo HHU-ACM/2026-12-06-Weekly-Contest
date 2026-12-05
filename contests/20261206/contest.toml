@@ -1,0 +1,6 @@
+name = "20261206周赛"
+language = "chinese"
+
+[[problem]]
+id = "cf-2290d"
+label = "A"
