@@ -1,5 +1,5 @@
 title = "约数卡牌游戏"
-tags = ["math", "number theory"]
+tags = ["博弈论", "数论"]
 group = "数论"
 
 [limits]

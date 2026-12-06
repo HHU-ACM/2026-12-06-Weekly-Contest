@@ -1,6 +1,6 @@
 title = "促销活动"
 rating = 900
-tags = ["greedy", "sortings", "前缀和"]
+tags = ["贪心", "排序", "前缀和"]
 group = "前缀和与差分"
 
 [limits]

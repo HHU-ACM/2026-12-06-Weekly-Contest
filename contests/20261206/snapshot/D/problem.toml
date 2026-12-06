@@ -1,4 +1,5 @@
 title = "非常简单的任务"
+tags = ["二分答案", "贪心"]
 group = "二分"
 
 [limits]

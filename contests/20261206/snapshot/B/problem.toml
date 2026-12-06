@@ -1,4 +1,5 @@
 title = "左侧最近的元素"
+tags = ["二分查找"]
 group = "二分"
 
 [limits]

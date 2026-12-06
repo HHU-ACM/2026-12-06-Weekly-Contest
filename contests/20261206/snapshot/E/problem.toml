@@ -1,5 +1,5 @@
 title = "字母下降"
-tags = ["data structures", "dsu", "greedy", "implementation", "strings"]
+tags = ["字符串", "贪心", "差分"]
 group = "字符串"
 
 [limits]

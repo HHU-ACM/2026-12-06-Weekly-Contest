@@ -1,6 +1,6 @@
 title = "奇数查询"
 rating = 900
-tags = ["data", "structures", "implementation", "前缀和"]
+tags = ["前缀和", "奇偶性"]
 group = "前缀和与差分"
 
 [limits]

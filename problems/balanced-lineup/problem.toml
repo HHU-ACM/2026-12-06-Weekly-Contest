@@ -1,5 +1,5 @@
 title = "平衡的队列"
-tags = ["RMQ", "ST表", "线段树"]
+tags = ["ST 表", "RMQ", "数据结构"]
 
 [limits]
 time = "1s"

@@ -1,5 +1,5 @@
 title = "分数与六"
-tags = ["implementation", "sortings", "strings"]
+tags = ["字符串", "模拟"]
 group = "字符串"
 
 [limits]

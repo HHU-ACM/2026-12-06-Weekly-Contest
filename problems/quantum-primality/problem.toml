@@ -1,4 +1,5 @@
 title = "量子素数判定"
+tags = ["数论", "概率", "素数定理", "Miller-Rabin"]
 
 [package]
 checker = "checker.cpp"
